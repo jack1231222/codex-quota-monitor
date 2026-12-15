@@ -3,8 +3,8 @@ const root="https://api.github.com/repos/jack1231222/codex-quota-monitor/release
 const publicReleases="https://github.com/jack1231222/codex-quota-monitor/releases/tag/";
 const id=name=>document.getElementById(name);
 const refresh=id("refresh");
-const n=new Intl.NumberFormat("zh-CN");
-const date=new Intl.DateTimeFormat("zh-CN",{dateStyle:"medium",timeZone:"UTC"});
+const n=new Intl.NumberFormat("en-US");
+const date=new Intl.DateTimeFormat("en-US",{dateStyle:"medium",timeZone:"UTC"});
 let previous=false;
 async function read(url) {
   const response=await fetch(url,{cache:"no-store",headers:{Accept:"application/vnd.github+json"},signal:AbortSignal.timeout(10000)});
@@ -30,7 +30,7 @@ function count(r) {
 }
 async function load(){
   refresh.disabled=true;
-  id("status").textContent="正在读取 GitHub…";
+  id("status").textContent="Loading from GitHub…";
   id("error").hidden=true;
   try {
     const [all,latest]=await Promise.all([releases(),read(root+"/latest").then(res=>res.json())]);
@@ -43,7 +43,7 @@ async function load(){
       a.href=publicReleases+encodeURIComponent(r.tag_name);
       a.textContent=r.tag_name;
       tr.insertCell().append(a);
-      tr.insertCell().textContent=r.prerelease?"测试版":"正式版";
+      tr.insertCell().textContent=r.prerelease?"Beta":"Stable";
       const t=new Date(r.published_at);
       tr.insertCell().textContent=Number.isNaN(t.getTime())?"—":date.format(t);
       tr.insertCell().textContent=n.format(downloads);
@@ -51,14 +51,14 @@ async function load(){
     }
     id("total").textContent=n.format(rows.reduce((sum,row)=>sum+row.downloads,0));
     id("stable-total").textContent=stable?n.format(stable.downloads):"—";
-    id("stable-version").textContent=stable?stable.r.tag_name:"暂无正式版 DMG";
+    id("stable-version").textContent=stable?stable.r.tag_name:"No stable DMG";
     id("rows").replaceChildren(result);
     id("breakdown").hidden=rows.length===0;
-    id("status").textContent="已读取 "+rows.length+" 个带有 DMG 的版本。";
+    id("status").textContent="Showing "+rows.length+" release"+(rows.length===1?"":"s")+" with a DMG.";
     previous=true;
   } catch {
     id("status").textContent="";
-    id("error").textContent=previous?"刷新失败，仍显示上次成功读取的数据。":"暂时无法读取统计。可重试，或从上方链接获取安装包。";
+    id("error").textContent=previous?"Refresh failed. Showing the last successfully loaded counts.":"Counts are unavailable right now. Try again or use the download link above.";
     id("error").hidden=false;
   } finally {refresh.disabled=false;}
 }

@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="zh-Hans">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>额度监控 · Mac 下载统计</title><link rel="icon" href="assets/quota-icon.svg"><link rel="stylesheet" href="assets/release.css"><script defer src="assets/downloads.js"></script></head>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Codex Quota Monitor · Mac Downloads</title><link rel="icon" href="assets/quota-icon.svg"><link rel="stylesheet" href="assets/release.css"><script defer src="assets/downloads.js"></script></head>
 <body>
-<header><div class="wrap narrow mast"><a class="brand" href="./"><img src="assets/quota-icon.svg" alt="">额度监控</a><nav class="nav" aria-label="产品导航"><a href="https://github.com/jack1231222/codex-quota-monitor">GitHub</a><a href="https://github.com/jack1231222/codex-quota-monitor/blob/main/docs/INSTALL.md#verify-the-download">校验</a><a class="cta" href="https://github.com/jack1231222/codex-quota-monitor/releases/latest">获取 Mac 版 ↗</a></nav></div></header>
+<header><div class="wrap narrow mast"><a class="brand" href="./"><img src="assets/quota-icon.svg" alt="">Codex Quota Monitor</a><nav class="nav" aria-label="Product navigation"><a href="https://github.com/jack1231222/codex-quota-monitor">GitHub</a><a href="https://github.com/jack1231222/codex-quota-monitor/blob/main/docs/INSTALL.md#verify-the-download">Verify</a><a class="cta" href="https://github.com/jack1231222/codex-quota-monitor/releases/latest">Get the Mac app ↗</a></nav></div></header>
 <main class="wrap narrow">
-<div class="heading"><h1>Mac 下载统计</h1><button id="refresh" type="button" disabled>刷新统计</button></div>
-<div class="stats" aria-live="polite"><div><h2>所有公开版本</h2><output id="total">—</output><p>DMG 下载次数（含测试版）</p></div><div><h2>最新正式版</h2><output id="stable-total">—</output><p id="stable-version">等待 GitHub 数据</p></div></div>
+<div class="heading"><h1>Mac downloads</h1><button id="refresh" type="button" disabled>Refresh counts</button></div>
+<div class="stats" aria-live="polite"><div><h2>All public releases</h2><output id="total">—</output><p>DMG downloads, including betas</p></div><div><h2>Latest stable release</h2><output id="stable-total">—</output><p id="stable-version">Waiting for GitHub data</p></div></div>
 <p class="state" id="status" role="status"></p>
 <p class="warning" id="error" role="alert" hidden></p>
-<noscript><p>启用 JavaScript 后可读取统计。<a href="https://github.com/jack1231222/codex-quota-monitor/releases">仍可查看和下载全部版本</a>。</p></noscript>
-<section class="section" id="breakdown" hidden><h2>按版本查看</h2><table aria-label="各版本 DMG 下载次数"><thead><tr><th scope="col">版本</th><th scope="col">渠道</th><th scope="col">发布日期（UTC）</th><th scope="col">DMG 下载</th></tr></thead><tbody id="rows"></tbody></table></section>
-<p class="meta">仅统计公开发行的 DMG。校验文件不计入；更新、测试和重复下载都可能计数，不代表独立用户人数。</p>
-<footer class="foot"><span>数据来自 <a href="https://api.github.com/repos/jack1231222/codex-quota-monitor/releases?per_page=100">GitHub Releases API</a>，可能有延迟。</span><nav class="links" aria-label="项目信息"><a href="./">产品页</a><a href="https://github.com/jack1231222/codex-quota-monitor/releases">全部版本</a><a href="https://github.com/jack1231222/codex-quota-monitor/blob/main/docs/FEEDBACK.md">反馈</a></nav></footer>
+<noscript><p>Enable JavaScript to load the counts. <a href="https://github.com/jack1231222/codex-quota-monitor/releases">Browse and download all releases</a>。</p></noscript>
+<section class="section" id="breakdown" hidden><h2>Downloads by version</h2><table aria-label="DMG downloads by version"><thead><tr><th scope="col">Version</th><th scope="col">Channel</th><th scope="col">Published (UTC)</th><th scope="col">DMG downloads</th></tr></thead><tbody id="rows"></tbody></table></section>
+<p class="meta">Counts include public DMG downloads only, not checksum files. Updates, test downloads, and repeat downloads may count; these are not unique users.</p>
+<footer class="foot"><span>Source: <a href="https://api.github.com/repos/jack1231222/codex-quota-monitor/releases?per_page=100">GitHub Releases API</a>. Counts may lag.</span><nav class="links" aria-label="Project links"><a href="./">App home</a><a href="https://github.com/jack1231222/codex-quota-monitor/releases">All releases</a><a href="https://github.com/jack1231222/codex-quota-monitor/blob/main/docs/FEEDBACK.md">Feedback</a></nav></footer>
 </main></body></html>
