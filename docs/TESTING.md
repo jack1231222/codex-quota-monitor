@@ -1,5 +1,14 @@
 # Release testing
 
+## v2.0.3 (build 20009)
+
+- The Apple Silicon DMG and app are Developer ID signed, notarized, and stapled. The mounted app was checked against the verified installed build.
+- Install and quit/reopen were verified on macOS 27.2.1 while preserving the local configuration. The package declares macOS 13 as its minimum; v2.0.3 was not independently installed on macOS 13.
+- Seven offline summary tests passed against the packaged Python runtime, including more than ten unread messages, concurrent clicks, and no API calls for zero unread or local-only alerts. Menu and summary states were also checked in a WebKit fixture.
+- No paid X searches or live AI summary calls were made for release verification. This release uses manual download; automatic update feeds remain unchanged.
+
+## v1.0.0-beta.1 (build 10016)
+
 Version: v1.0.0-beta.1, build 10016, Apple Silicon.
 
 - The app and DMG are Developer ID signed, notarized, and stapled. Keep Gatekeeper enabled.

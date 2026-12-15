@@ -16,6 +16,6 @@ Choose **Import Legacy Records**, select the old CodexResetForecast data folder,
 
 ## Updates and uninstall
 
-Right-click the menu bar item and choose **Check for Updates**. **Receive Beta Updates** is an explicit opt-in; automatic installation is off. Keep Gatekeeper enabled; do not remove quarantine flags to install this app.
+Version 2.0.3 is a manual download from Releases. Quit before replacing an existing copy; leave Application Support and Keychain data in place. The automatic update feeds are not changed by this release. Otherwise, right-click the menu bar item and choose **Check for Updates**. **Receive Beta Updates** is an explicit opt-in; automatic installation is off. Keep Gatekeeper enabled; do not remove quarantine flags to install this app.
 
 To uninstall, disable Open at Login, quit the app, and move the application to Trash. Application data and Keychain entries remain unless you explicitly remove them. The app does not install the older product's LaunchAgents.
