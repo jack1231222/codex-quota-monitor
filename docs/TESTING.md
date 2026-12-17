@@ -1,5 +1,10 @@
 # Release testing
 
+## v2.0.4 (build 20010)
+
+- Checked the Beijing-time weekday, midnight and year boundaries, invalid values, and compact WebKit layouts in English and Simplified Chinese at 380 and 460 pixels.
+- Verified the signed app and DMG, and checked that the public bundle includes no local configuration. macOS 13 is the declared minimum, not an independently tested installation for this release.
+
 ## v2.0.3 (build 20009)
 
 - The Apple Silicon DMG and app are Developer ID signed, notarized, and stapled. The mounted app was checked against the verified installed build.

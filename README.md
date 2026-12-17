@@ -4,7 +4,7 @@
 
 <p align="center">See local Codex quota, the next reset, and unread alerts from your Mac menu bar.</p>
 
-<p align="center"><a href="https://github.com/jack1231222/codex-quota-monitor/releases/download/v2.0.3/CodexQuotaMonitor-2.0.3-macOS-arm64.dmg"><img src="assets/download-mac.svg" width="296" alt="Download v2.0.3 for Mac"></a></p>
+<p align="center"><a href="https://github.com/jack1231222/codex-quota-monitor/releases/download/v2.0.4/CodexQuotaMonitor-2.0.4-macOS-arm64.dmg"><img src="assets/download-mac.svg" width="296" alt="Download v2.0.4 for Mac"></a></p>
 
 <p align="center"><a href="docs/INSTALL.md#verify-the-download"><img src="assets/verified-build.svg" width="384" alt="Apple notarized and Developer ID signed"></a></p>
 
@@ -18,11 +18,11 @@
 
 ## Get started
 
-1. Open the [DMG](https://github.com/jack1231222/codex-quota-monitor/releases/download/v2.0.3/CodexQuotaMonitor-2.0.3-macOS-arm64.dmg) and move the app to Applications. Python is included.
+1. Open the [DMG](https://github.com/jack1231222/codex-quota-monitor/releases/download/v2.0.4/CodexQuotaMonitor-2.0.4-macOS-arm64.dmg) and move the app to Applications. Python is included.
 2. Sign in to Codex on the same Mac. The app reads local quota without asking for your Codex password.
 3. Open the menu bar item. Use the full panel for message history, source status, and costs.
 
-To update, quit the old app, then replace it without removing its data. v2.0.3 is a manual download; update feeds are unchanged.
+To update, quit the old app, then replace it without removing its data. v2.0.4 is a manual download; update feeds are unchanged.
 
 ## What it does
 
@@ -41,6 +41,6 @@ The app is available in English and Simplified Chinese. See the [tested scope](d
 | Report an issue | [Report a bug](https://github.com/jack1231222/codex-quota-monitor/issues/new?template=bug.yml) · [Feedback guide](docs/FEEDBACK.md) |
 | Report a security concern | [Security policy](SECURITY.md) |
 
-[Latest release](https://github.com/jack1231222/codex-quota-monitor/releases/latest) · [All releases](https://github.com/jack1231222/codex-quota-monitor/releases) · [SHA256SUMS](https://github.com/jack1231222/codex-quota-monitor/releases/download/v2.0.3/SHA256SUMS) · [Changelog](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[Latest release](https://github.com/jack1231222/codex-quota-monitor/releases/latest) · [All releases](https://github.com/jack1231222/codex-quota-monitor/releases) · [SHA256SUMS](https://github.com/jack1231222/codex-quota-monitor/releases/download/v2.0.4/SHA256SUMS) · [Changelog](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 Independent software, not affiliated with or endorsed by OpenAI. This repository distributes the app and documentation; source code is private.

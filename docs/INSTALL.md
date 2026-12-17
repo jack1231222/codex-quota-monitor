@@ -16,16 +16,16 @@ Choose **Import Legacy Records**, select the old CodexResetForecast data folder,
 
 ## Updates and uninstall
 
-Version 2.0.3 is a manual download from Releases. Quit before replacing an existing copy; leave Application Support and Keychain data in place. The automatic update feeds are not changed by this release. Otherwise, right-click the menu bar item and choose **Check for Updates**. **Receive Beta Updates** is an explicit opt-in; automatic installation is off. Keep Gatekeeper enabled; do not remove quarantine flags to install this app.
+Version 2.0.4 is a manual download from Releases. Quit before replacing an existing copy; leave Application Support and Keychain data in place. The automatic update feeds are not changed by this release. Otherwise, right-click the menu bar item and choose **Check for Updates**. **Receive Beta Updates** is an explicit opt-in; automatic installation is off. Keep Gatekeeper enabled; do not remove quarantine flags to install this app.
 
 To uninstall, disable Open at Login, quit the app, and move the application to Trash. Application data and Keychain entries remain unless you explicitly remove them. The app does not install the older product's LaunchAgents.
 
 ## Verify the download
 
-Download the DMG and [SHA256SUMS](https://github.com/jack1231222/codex-quota-monitor/releases/download/v2.0.3/SHA256SUMS) from the same release. In Terminal, go to the folder holding both files and run:
+Download the DMG and [SHA256SUMS](https://github.com/jack1231222/codex-quota-monitor/releases/download/v2.0.4/SHA256SUMS) from the same release. In Terminal, go to the folder holding both files and run:
 
 ```sh
 shasum -a 256 -c SHA256SUMS
 ```
 
-The DMG should be reported as `OK`. The v2.0.3 DMG and the app it contains are both Developer ID signed and Apple notarized. Do not ignore a checksum mismatch or disable Gatekeeper.
+The DMG should be reported as `OK`. The v2.0.4 DMG and the app it contains are both Developer ID signed and Apple notarized. Do not ignore a checksum mismatch or disable Gatekeeper.

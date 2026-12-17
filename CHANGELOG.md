@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.4
+
+The quota reset line now includes the weekday in Beijing time. The full label stays together in compact layouts. [Release notes and download](https://github.com/jack1231222/codex-quota-monitor/releases/tag/v2.0.4).
+
 ## 2.0.3
 
 Redesigned quota and activity panel, separate unread and recent lists, optional AI summaries of all unread alerts, opt-in translation backfill, and public-source fallback improvements. [Release notes and download](https://github.com/jack1231222/codex-quota-monitor/releases/tag/v2.0.3).
